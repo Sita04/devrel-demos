@@ -27,7 +27,7 @@ GITLAB_MCP_URL: str = os.environ.get(
     "GITLAB_MCP_URL", f"https://{GITLAB_INSTANCE_URL}/api/v4/mcp"
 )
 # Where the user is redirected after granting consent (auth manager 3LO).
-GITLAB_AUTH_MANAGER_CONTINUE_URI: str = os.environ.get("GITLAB_AUTH_MANAGER_CONTINUE_URI", "https://vertexaisearch.cloud.google.com/oauth-redirect")  # <---  3. FILL HERE to use Gitlab
+GITLAB_AUTH_MANAGER_CONTINUE_URI: str = os.environ.get("GITLAB_AUTH_MANAGER_CONTINUE_URI", "https://vertexaisearch.cloud.google.com/oauth-redirect")  
 GITLAB_AUTH_CONNECTOR: str = os.environ.get("GITLAB_AUTH_CONNECTOR", "gitlab")
 # ---------------------------------------------------------------------------
 
@@ -37,6 +37,6 @@ GITLAB_AUTH_CONNECTOR: str = os.environ.get("GITLAB_AUTH_CONNECTOR", "gitlab")
 GITHUB_MCP_URL: str = os.environ.get(
     "GITHUB_MCP_URL", "https://api.githubcopilot.com/mcp/"
 )   
-GITHUB_AUTH_MANAGER_CONTINUE_URI: str = os.environ.get("GITHUB_AUTH_MANAGER_CONTINUE_URI", "https://vertexaisearch.cloud.google.com/oauth-redirect")  # <---  4. FILL HERE to use Github
-GITHUB_AUTH_CONNECTOR: str = os.environ.get("GITHUB_AUTH_CONNECTOR", "github")                        # <---  5. FILL HERE to use Github
+GITHUB_AUTH_MANAGER_CONTINUE_URI: str = os.environ.get("GITHUB_AUTH_MANAGER_CONTINUE_URI", "https://vertexaisearch.cloud.google.com/oauth-redirect") 
+GITHUB_AUTH_CONNECTOR: str = os.environ.get("GITHUB_AUTH_CONNECTOR", "github")                     
 # ---------------------------------------------------------------------------
