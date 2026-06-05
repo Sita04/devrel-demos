@@ -1,0 +1,20 @@
+[project]
+name = "agent-identity-auth-manager"
+version = "0.1.0"
+description = "DevOps Assistant agent using Agent Identity auth-manager (3LO) for GitHub and GitLab."
+requires-python = ">=3.10"
+dependencies = [
+    # ADK + the agent-identity auth manager integration (GcpAuthProvider).
+    "google-adk[agent-identity]>=1.30.0",
+    # Vertex AI SDK — provides vertexai.Client + AdkApp for Agent Engine deploy.
+    "google-cloud-aiplatform[adk,agent_engines]>=1.112.0",
+    # MCP client used by the GitHub / GitLab toolsets.
+    "mcp>=1.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
